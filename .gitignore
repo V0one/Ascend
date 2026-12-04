@@ -1,5 +1,33 @@
+# dépendances
 node_modules/
+
+# Expo
+.expo/
 dist/
-.env*
+web-build/
+expo-env.d.ts
+
+# natif généré
+/ios
+/android
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro / logs
+.metro-health-check*
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
 .DS_Store
+*.pem
+
+# secrets : jamais sur GitHub
+.env
+.env.*
+!.env.example
 *.local
